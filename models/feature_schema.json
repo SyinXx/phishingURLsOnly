@@ -1,0 +1,488 @@
+{
+ "length_url": {
+  "kind": "float",
+  "min": 12.0,
+  "max": 1386.0,
+  "median": 47.0
+ },
+ "length_hostname": {
+  "kind": "float",
+  "min": 4.0,
+  "max": 214.0,
+  "median": 18.0
+ },
+ "ip": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "nb_dots": {
+  "kind": "float",
+  "min": 1.0,
+  "max": 24.0,
+  "median": 2.0
+ },
+ "nb_hyphens": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 28.0,
+  "median": 0.0
+ },
+ "nb_at": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 4.0,
+  "median": 0.0
+ },
+ "nb_qm": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 3.0,
+  "median": 0.0
+ },
+ "nb_and": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 19.0,
+  "median": 0.0
+ },
+ "nb_eq": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 19.0,
+  "median": 0.0
+ },
+ "nb_underscore": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 18.0,
+  "median": 0.0
+ },
+ "nb_tilde": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "nb_percent": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 96.0,
+  "median": 0.0
+ },
+ "nb_slash": {
+  "kind": "float",
+  "min": 2.0,
+  "max": 29.0,
+  "median": 4.0
+ },
+ "nb_star": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "nb_colon": {
+  "kind": "float",
+  "min": 1.0,
+  "max": 5.0,
+  "median": 1.0
+ },
+ "nb_comma": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 4.0,
+  "median": 0.0
+ },
+ "nb_semicolumn": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 12.0,
+  "median": 0.0
+ },
+ "nb_dollar": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 6.0,
+  "median": 0.0
+ },
+ "nb_space": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 18.0,
+  "median": 0.0
+ },
+ "nb_www": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 2.0,
+  "median": 0.0
+ },
+ "nb_com": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 6.0,
+  "median": 0.0
+ },
+ "nb_dslash": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "http_in_path": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 4.0,
+  "median": 0.0
+ },
+ "https_token": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 1.0
+ },
+ "ratio_digits_url": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 0.65234375,
+  "median": 0.0
+ },
+ "ratio_digits_host": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 0.8,
+  "median": 0.0
+ },
+ "punycode": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "port": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "tld_in_path": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "tld_in_subdomain": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "abnormal_subdomain": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "nb_subdomains": {
+  "kind": "float",
+  "min": 1.0,
+  "max": 3.0,
+  "median": 2.0
+ },
+ "prefix_suffix": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "random_domain": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "shortening_service": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "path_extension": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "nb_redirection": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 6.0,
+  "median": 0.0
+ },
+ "nb_external_redirection": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "length_words_raw": {
+  "kind": "float",
+  "min": 1.0,
+  "max": 106.0,
+  "median": 5.0
+ },
+ "char_repeat": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 101.0,
+  "median": 3.0
+ },
+ "shortest_words_raw": {
+  "kind": "float",
+  "min": 1.0,
+  "max": 31.0,
+  "median": 3.0
+ },
+ "shortest_word_host": {
+  "kind": "float",
+  "min": 1.0,
+  "max": 39.0,
+  "median": 3.0
+ },
+ "shortest_word_path": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 40.0,
+  "median": 2.0
+ },
+ "longest_words_raw": {
+  "kind": "float",
+  "min": 2.0,
+  "max": 507.0,
+  "median": 11.0
+ },
+ "longest_word_host": {
+  "kind": "float",
+  "min": 1.0,
+  "max": 62.0,
+  "median": 10.0
+ },
+ "longest_word_path": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 507.0,
+  "median": 7.0
+ },
+ "avg_words_raw": {
+  "kind": "float",
+  "min": 2.0,
+  "max": 128.25,
+  "median": 6.375
+ },
+ "avg_word_host": {
+  "kind": "float",
+  "min": 1.0,
+  "max": 39.0,
+  "median": 7.0
+ },
+ "avg_word_path": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 250.0,
+  "median": 4.8
+ },
+ "phish_hints": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 10.0,
+  "median": 0.0
+ },
+ "domain_in_brand": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "brand_in_subdomain": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "brand_in_path": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "suspecious_tld": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "statistical_report": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 2.0,
+  "median": 0.0
+ },
+ "nb_hyperlinks": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 4659.0,
+  "median": 33.0
+ },
+ "ratio_intHyperlinks": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.7350993379999999
+ },
+ "ratio_extHyperlinks": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.133333333
+ },
+ "nb_extCSS": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 124.0,
+  "median": 0.0
+ },
+ "ratio_extRedirection": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 2.0,
+  "median": 0.0
+ },
+ "ratio_extErrors": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "login_form": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "external_favicon": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "links_in_tags": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 100.0,
+  "median": 60.0
+ },
+ "ratio_intMedia": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 100.0,
+  "median": 11.11111111
+ },
+ "ratio_extMedia": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 100.0,
+  "median": 0.0
+ },
+ "iframe": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "popup_window": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "safe_anchor": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 100.0,
+  "median": 20.0
+ },
+ "onmouseover": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "right_clic": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "empty_title": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "domain_in_title": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 1.0
+ },
+ "domain_with_copyright": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "whois_registered_domain": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "domain_registration_length": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 29829.0,
+  "median": 248.0
+ },
+ "domain_age": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 12874.0,
+  "median": 5160.0
+ },
+ "web_traffic": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 10767986.0,
+  "median": 1000.0
+ },
+ "dns_record": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 0.0
+ },
+ "google_index": {
+  "kind": "binary",
+  "min": 0.0,
+  "max": 1.0,
+  "median": 1.0
+ },
+ "page_rank": {
+  "kind": "float",
+  "min": 0.0,
+  "max": 10.0,
+  "median": 3.0
+ }
+}
