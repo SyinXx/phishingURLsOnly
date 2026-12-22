@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phishing URL Scorer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Phishing URL Scorer</h1>
+      <p>Paste a URL to check its phishing probability and risk tier.</p>
+    </header>
+
+    <form id="scan-form" class="scan-form" autocomplete="off">
+      <input
+        type="url"
+        id="url-input"
+        name="url"
+        placeholder="https://example.com"
+        required
+      />
+      <button type="submit" id="scan-btn">Scan URL</button>
+    </form>
+
+    <p id="error-msg" class="error-msg hidden" role="alert"></p>
+
+    <section id="result-card" class="result-card hidden" aria-live="polite">
+      <div class="result-header">
+        <span id="risk-badge" class="badge">LOW</span>
+        <span id="score-value" class="score">0%</span>
+      </div>
+
+      <div class="meter">
+        <div id="meter-fill" class="meter-fill"></div>
+      </div>
+
+      <dl class="details">
+        <div>
+          <dt>Scanned URL</dt>
+          <dd id="result-url"></dd>
+        </div>
+        <div>
+          <dt>Assessment</dt>
+          <dd id="result-category"></dd>
+        </div>
+        <div>
+          <dt>Danger Flag</dt>
+          <dd id="result-danger"></dd>
+        </div>
+        <div>
+          <dt>Notes</dt>
+          <dd id="result-note"></dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
